@@ -150,7 +150,7 @@
     return-object v0
 
     :catch_ver
-    const-string v0, "3.9.15"
+    const-string v0, "3.9.16"
 
     return-object v0
 
@@ -217,7 +217,7 @@
     return-object v0
 
     :catch_ver
-    const-string v0, "Zyvix 3.9.15 (54)\nMotion Type\ncom.typespark.app"
+    const-string v0, "Zyvix 3.9.16 (55)\nMotion Type\ncom.typespark.app"
 
     return-object v0
 

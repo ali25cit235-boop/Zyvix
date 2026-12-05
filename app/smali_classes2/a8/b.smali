@@ -1222,7 +1222,7 @@
 
     move-result-object v10
 
-    const v15, 0x3f4ccccd    # 0.8f
+    const v15, 0x3e99999a    # 0.3f
 
     iget-wide v11, v0, La8/c;->d:J
 
@@ -3468,7 +3468,7 @@
 
     move-result-object v3
 
-    const/4 v12, 0x0
+    sget-object v12, Landroidx/compose/foundation/layout/d;->c:Landroidx/compose/foundation/layout/FillElement;
 
     move-object v1, v13
 
@@ -3618,7 +3618,7 @@
 
     sget-wide v13, Lg8/a;->c:J
 
-    const v8, 0x3f6b851f    # 0.92f
+    const v8, 0x3f19999a    # 0.6f
 
     invoke-static {v13, v14, v8}, Lq0/w;->c(JF)J
 
@@ -4524,7 +4524,7 @@
 
     sget-wide v5, Lg8/a;->c:J
 
-    const v7, 0x3f6b851f    # 0.92f
+    const v7, 0x3f19999a    # 0.6f
 
     invoke-static {v5, v6, v7}, Lq0/w;->c(JF)J
 
@@ -5053,6 +5053,12 @@
 
     sget-object v3, Lj0/n;->B:Lj0/n;
 
+    const/high16 v4, 0x41800000    # 16.0f
+
+    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
+
+    move-result-object v3
+
     const/4 v13, 0x7
 
     const/4 v15, 0x0
@@ -5060,12 +5066,6 @@
     const/4 v5, 0x0
 
     invoke-static {v13, v6, v3, v15, v5}, Landroidx/compose/foundation/a;->f(ILe9/a;Lj0/q;Ljava/lang/String;Z)Lj0/q;
-
-    move-result-object v3
-
-    const/high16 v4, 0x41200000    # 10.0f
-
-    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
 
     move-result-object v3
 
@@ -5123,6 +5123,12 @@
 
     sget-object v3, Lj0/n;->B:Lj0/n;
 
+    const/high16 v4, 0x41800000    # 16.0f
+
+    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
+
+    move-result-object v3
+
     const/4 v13, 0x7
 
     const/4 v15, 0x0
@@ -5130,12 +5136,6 @@
     const/4 v5, 0x0
 
     invoke-static {v13, v6, v3, v15, v5}, Landroidx/compose/foundation/a;->f(ILe9/a;Lj0/q;Ljava/lang/String;Z)Lj0/q;
-
-    move-result-object v3
-
-    const/high16 v4, 0x41200000    # 10.0f
-
-    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
 
     move-result-object v3
 
@@ -5195,6 +5195,12 @@
 
     sget-object v3, Lj0/n;->B:Lj0/n;
 
+    const/high16 v4, 0x41800000    # 16.0f
+
+    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
+
+    move-result-object v3
+
     const/4 v13, 0x7
 
     const/4 v15, 0x0
@@ -5202,12 +5208,6 @@
     const/4 v5, 0x0
 
     invoke-static {v13, v6, v3, v15, v5}, Landroidx/compose/foundation/a;->f(ILe9/a;Lj0/q;Ljava/lang/String;Z)Lj0/q;
-
-    move-result-object v3
-
-    const/high16 v4, 0x41200000    # 10.0f
-
-    invoke-static {v3, v4}, Landroidx/compose/foundation/layout/a;->m(Lj0/q;F)Lj0/q;
 
     move-result-object v3
 

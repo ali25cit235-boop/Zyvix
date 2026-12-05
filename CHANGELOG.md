@@ -2,6 +2,14 @@
 
 All versions are single-APK releases (`zyvix-single.apk`) unless noted. Package `com.typespark.app`, label `Zyvix`.
 
+## v55 — 3.9.16 (5 Dec 2026) — FIX ROUND
+
+- Transparency back: v53 frost reverted to the exact v52 values (theme surfaces 80% alpha, screen roots transparent, home tile gold stop 0.30, home dark cards 0.60).
+- Bottom navigation bar fixed: the Scaffold now fills the screen so the bar is pinned to the bottom, and tap targets widened to 16dp with the padding placed before the clickable (previously the padding sat outside the tap area). Home / Upcoming / Settings clicks were already wired since v48 — the bar was pushed below the fold by the tall home content.
+- Root causes (why v54 looked wrong on the phone): the frost was a deliberate v53 readability fix that overshot; the home animation is a one-time entrance (150 ms stagger), not a continuous loop, so it is easy to miss; the update notification was correctly silent until v55 because version.json was 54. The install itself was verified correct — v54 (3.9.15) was the version installed.
+- Single APK: MD5 `db68a4c5c351cf10038199820efa6142` (~41 MB).
+- Website: honest wording throughout — no full video editing claims; "Full video editing is coming soon".
+
 ## v54 — 3.9.15 (5 Dec 2026) — LAUNCH VERSION
 
 - Home screen animated: entrance sequence logo → tagline → tiles → footer (150 ms tile stagger) + 3 drifting gold dots. Honest note: entrance motion only — no true 3D, no continuous shimmer loop (too risky for launch).

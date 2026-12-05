@@ -4871,7 +4871,7 @@
 
     sget-object v2, Landroidx/compose/foundation/layout/d;->c:Landroidx/compose/foundation/layout/FillElement;
 
-    const-wide v3, 0xE60A0F1E00000000L
+    const-wide v3, 0x0
 
     sget-object v5, Lq0/O;->a:Lq0/M;
 

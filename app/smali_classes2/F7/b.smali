@@ -98,7 +98,7 @@
 
     const-string v1, "app_version"
 
-    const-string v2, "3.9.15"
+    const-string v2, "3.9.16"
 
     invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 

@@ -230,7 +230,7 @@
 
     move-result-object v5
 
-    const-wide v2, 0xE60A0F1E00000000L
+    const-wide v2, 0x0
 
     sget-object v15, Lq0/O;->a:Lq0/M;
 

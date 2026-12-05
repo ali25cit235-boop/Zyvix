@@ -1200,7 +1200,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "App: Zyvix 3.9.15 (54, release)\nDevice: "
+    const-string v1, "App: Zyvix 3.9.16 (55, release)\nDevice: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

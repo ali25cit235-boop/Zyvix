@@ -53,7 +53,7 @@
 
     sput-wide v0, Lg8/a;->a:J
 
-    const-wide v0, 0xe80a0f1eL
+    const-wide v0, 0xcc0a0f1eL
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
@@ -61,7 +61,7 @@
 
     sput-wide v0, Lg8/a;->b:J
 
-    const-wide v0, 0xe80e1526L
+    const-wide v0, 0xcc0e1526L
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
@@ -69,7 +69,7 @@
 
     sput-wide v0, Lg8/a;->c:J
 
-    const-wide v0, 0xe8121b30L
+    const-wide v0, 0xcc121b30L
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
@@ -77,7 +77,7 @@
 
     sput-wide v0, Lg8/a;->d:J
 
-    const-wide v0, 0xe816223aL
+    const-wide v0, 0xcc16223aL
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
@@ -85,7 +85,7 @@
 
     sput-wide v0, Lg8/a;->e:J
 
-    const-wide v0, 0xe81b2a45L
+    const-wide v0, 0xcc1b2a45L
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
@@ -93,7 +93,7 @@
 
     sput-wide v0, Lg8/a;->f:J
 
-    const-wide v0, 0xe824365aL
+    const-wide v0, 0xcc24365aL
 
     invoke-static {v0, v1}, Lq0/O;->d(J)J
 
