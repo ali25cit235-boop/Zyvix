@@ -1,0 +1,6 @@
+format 1
+built 2026-10-24
+natural_earth 5.2.0-pre (10m countries normal/ind/pak, 10m populated places)
+ourairports airports.csv (downloaded with the build)
+geonames cities1000 (main region all, rest of world >= 15000 + capitals), admin1 names, alternate names for IN PK BD NP LK AE SA QA OM KW BH (CC BY 4.0)
+views applied only inside lon 60.0..98.0, lat 5.0..37.5

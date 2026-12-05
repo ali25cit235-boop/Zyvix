@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="kt_movies" path="Movies/Zyvix/" />
+    <external-files-path name="kt_private" path="Zyvix/" />
+</paths>

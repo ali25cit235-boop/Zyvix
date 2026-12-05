@@ -1,0 +1,79 @@
+.class public final Lj5/t1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Li6/c;
+
+
+# static fields
+.field public static final a:Lj5/t1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lj5/t1;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lj5/t1;->a:Lj5/t1;
+
+    new-instance v0, Lj5/r;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lj5/r;-><init>(I)V
+
+    const-class v1, Lj5/v;
+
+    invoke-static {v1, v0}, Lh0/v;->s(Ljava/lang/Class;Lj5/r;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    const/4 v2, 0x2
+
+    invoke-static {v0, v2}, Lh0/v;->g(Ljava/util/HashMap;I)Lj5/r;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Lh0/v;->s(Ljava/lang/Class;Lj5/r;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    const/4 v2, 0x3
+
+    invoke-static {v0, v2}, Lh0/v;->g(Ljava/util/HashMap;I)Lj5/r;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Lh0/v;->s(Ljava/lang/Class;Lj5/r;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lh0/v;->v(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    if-nez p1, :cond_0
+
+    check-cast p2, Li6/d;
+
+    const/4 p1, 0x0
+
+    throw p1
+
+    :cond_0
+    new-instance p1, Ljava/lang/ClassCastException;
+
+    invoke-direct {p1}, Ljava/lang/ClassCastException;-><init>()V
+
+    throw p1
+.end method

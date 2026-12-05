@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ZYVIX v52: slow gold-dot drift 1 — drifts right and up, fades gently, loops forever (reverse) -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="9000"
+    android:fillAfter="true"
+    android:repeatCount="infinite"
+    android:repeatMode="reverse">
+    <translate
+        android:duration="9000"
+        android:fromXDelta="0%p"
+        android:toXDelta="6%p"
+        android:fromYDelta="0%p"
+        android:toYDelta="-4%p" />
+    <alpha
+        android:duration="9000"
+        android:fromAlpha="0.35"
+        android:toAlpha="0.85" />
+</set>

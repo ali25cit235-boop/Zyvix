@@ -1,0 +1,23 @@
+# Build outputs — never commit APKs or signing material (APKs go in GitHub Releases only)
+*.apk
+*.apks
+*.idsig
+*.keystore
+*.jks
+*.keystore-pass.txt
+*.pem
+*.key
+
+# apktool / build intermediates
+build/
+dist/
+original/
+*.log
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zyvix — Turn Text Into Magic | Free Motion Type &amp; Auto Captions for Android</title>
+<meta name="description" content="Zyvix turns your words into moving video. Motion Type kinetic typography + Auto Captions, free with no ads. Download the official APK for Android.">
+<meta property="og:title" content="Zyvix — Turn Text Into Magic">
+<meta property="og:description" content="Motion Type + Auto Captions for Android. Free. No ads. Download the official APK.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/zyvix-logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=JetBrains+Mono:wght@400;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Announcement bar (tuition-demo style): one honest line, links to download -->
+<div class="announce-bar">
+  <a href="#download">Free forever &middot; No ads &middot; No login &mdash; Download Zyvix v54 now &rarr;</a>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Zyvix home">
+      <img src="assets/zyvix-logo.png" alt="Zyvix logo" class="brand-logo" width="40" height="40">
+      <span class="brand-name">Zyvix</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#top" class="active">Home</a>
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#about">About</a>
+      <a href="#opensource">Open Source</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small" href="#download">Download App</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO (demo standard: side-image layout) ============ -->
+  <section class="hero">
+    <!-- NEW round-3 hero background: gold silk ribbons + bokeh + bubbles
+         on pure black, with empty dark space for the headline. NO logo
+         baked into the image (the real logo sits in the hero visual
+         below, crisp). Slow Ken Burns zoom + canvas gold particles +
+         rising glass bubbles + shimmer make it feel alive like a video. -->
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-img hero-img-desktop" src="assets/hero-bg-v3.jpg" alt="" fetchpriority="high">
+      <img class="hero-img hero-img-mobile" src="assets/hero-bg-v3-mobile.jpg" alt="" fetchpriority="high">
+      <canvas class="hero-particles" id="heroParticles"></canvas>
+      <div class="hero-shimmer"></div>
+      <div class="hero-shade"></div>
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Free Android app &middot; No ads &middot; No sign-up</p>
+        <h1 class="kinetic" aria-label="Zyvix — Turn text into magic.">
+          <span class="w w-move">ZYVIX</span>
+        </h1>
+        <p class="hero-brand-sub">Turn Text Into <span class="script-gold">Magic</span></p>
+        <p class="hero-sub">The Ultimate Kinetic Typography Video Editor for Android. Turn plain text into moving video &mdash; kinetic typography and automatic captions, made on your phone in minutes.</p>
+        <ul class="hero-checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Auto Captions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Motion Text &amp; Effects</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>100+ Sound Effects</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>114+ Stickers &amp; More</li>
+        </ul>
+        <div class="hero-ctas">
+          <a class="btn btn-big" href="download">Get Started &rarr;</a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+        <p class="hero-meta">Version 3.9.15 (v54) &middot; Android 7.0+ &middot; Updated 5 Dec 2026</p>
+      </div>
+
+      <!-- Hero visual: the REAL logo on a glass tile, gold orbit rings,
+           floating tool chips. Crisp (not an AI-mangled icon), animated. -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-orbit hero-orbit-1"></div>
+        <div class="hero-orbit hero-orbit-2"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-tile">
+          <img src="assets/zyvix-logo.png" alt="" width="200" height="200">
+        </div>
+        <div class="hero-chip-float hero-chip-1">Motion Type</div>
+        <div class="hero-chip-float hero-chip-2">Auto Captions</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Motion Type</span><span class="mq-dot">&#9670;</span><span>Auto Captions</span><span class="mq-dot">&#9670;</span><span>100+ Sound Effects</span><span class="mq-dot">&#9670;</span><span>114 Stickers</span><span class="mq-dot">&#9670;</span><span>No Ads</span><span class="mq-dot">&#9670;</span>
+      <span>Motion Type</span><span class="mq-dot">&#9670;</span><span>Auto Captions</span><span class="mq-dot">&#9670;</span><span>100+ Sound Effects</span><span class="mq-dot">&#9670;</span><span>114 Stickers</span><span class="mq-dot">&#9670;</span><span>No Ads</span><span class="mq-dot">&#9670;</span>
+    </div>
+  </div>
+
+  <!-- ============ FEATURE CHIPS (true claims only — no invented stats) ============ -->
+  <section class="chips-bar" aria-label="What Zyvix includes">
+    <div class="wrap chips-inner">
+      <span class="chip">Auto Captions</span>
+      <span class="chip">Motion Text &amp; Effects</span>
+      <span class="chip">100+ Sound Effects</span>
+      <span class="chip">114+ Stickers</span>
+      <span class="chip chip-gold">Free</span>
+      <span class="chip">No Ads</span>
+      <span class="chip">No Login</span>
+      <span class="chip">No Subscription</span>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <p class="eyebrow reveal">Powerful Features</p>
+      <h2 class="reveal">Create stunning videos <span class="serif-accent">with Zyvix</span></h2>
+      <p class="section-sub reveal">From simple text to viral content &mdash; all in one app.</p>
+
+      <div class="phones-solo reveal" aria-label="Zyvix app screen — both tools in one place">
+        <div class="phone phone-solo">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <div class="app-bar">
+              <img src="assets/zyvix-logo.png" alt="" width="26" height="26">
+              <span>Zyvix</span>
+            </div>
+            <div class="app-hero-card">
+              <span class="app-card-label">Motion Type</span>
+              <span class="app-demo-line"><span class="app-demo-word">Make it</span> <span class="app-demo-word">Awesome</span></span>
+              <span class="app-demo-sub">Kinetic typography</span>
+            </div>
+            <div class="app-hero-card">
+              <span class="app-card-label">Auto Captions</span>
+              <div class="caption-stage caption-stage--phone">
+                <span class="cap-word">Hello</span>
+                <span class="cap-word">world,</span>
+                <span class="cap-word cap-gold">this</span>
+                <span class="cap-word cap-gold">is</span>
+                <span class="cap-word">Zyvix.</span>
+              </div>
+              <span class="app-demo-sub">Captions, word by word</span>
+            </div>
+            <div class="app-card">
+              <span class="app-card-label">Languages</span>
+              <span class="app-card-text">Hindi &middot; Hinglish &middot; English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="phones-caption reveal">App preview &mdash; the screen shown is a preview of the app, not a screenshot.</p>
+
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
+          <h3>Motion Type</h3>
+          <p>Kinetic typography. Type your words, pick a style, and watch them move.</p>
+          <span class="tag tag-live">Available now</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15h4M14 15h4M6 11h8"/></svg></div>
+          <h3>Auto Captions</h3>
+          <p>Automatic subtitles on your videos, appearing word by word.</p>
+          <span class="tag tag-live">Available now</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg></div>
+          <h3>Script to Video</h3>
+          <p>Turn a written script into a finished video.</p>
+          <span class="tag tag-soon">Coming soon</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a9 9 0 0 1 0 14"/></svg></div>
+          <h3>Text to Voice</h3>
+          <p>Turn your text into a natural voiceover.</p>
+          <span class="tag tag-soon">Coming soon</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3>Viral Effects</h3>
+          <p>Trending effects for short videos that stand out.</p>
+          <span class="tag tag-soon">Coming soon</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3>Audio Editor</h3>
+          <p>Cut, mix and polish your video&rsquo;s sound.</p>
+          <span class="tag tag-soon">Coming soon</span>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y2="8.12" x2="12" y2="12"/></svg></div>
+          <h3>Background Remover</h3>
+          <p>Remove the background from your clips and photos.</p>
+          <span class="tag tag-soon">Coming soon</span>
+        </article>
+        <article class="feature-card feature-free reveal">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Free. No ads.</h3>
+          <p>No subscription, no ads, no paywall. 100+ sound effects and 114 stickers are built in. Exports carry the Zyvix watermark.</p>
+          <span class="tag tag-live">Free forever</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWCASE (one screen, both tools) ============ -->
+  <section class="section section-alt" id="showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">See it in action</p>
+      <h2 class="reveal">Two tools. <span class="serif-accent">One app.</span></h2>
+      <p class="section-sub reveal">Both live in the app today &mdash; together in a single screen.</p>
+
+      <div class="showcase-single reveal">
+        <figure class="showcase-visual">
+          <div class="phone showcase-phone">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <div class="app-bar">
+                <img src="assets/zyvix-logo.png" alt="" width="26" height="26">
+                <span>Zyvix</span>
+              </div>
+              <div class="app-hero-card">
+                <span class="app-card-label">Motion Type</span>
+                <span class="app-demo-line"><span class="app-demo-word">Make it</span> <span class="app-demo-word">Awesome</span></span>
+                <span class="app-demo-sub">Kinetic typography</span>
+              </div>
+              <div class="app-hero-card">
+                <span class="app-card-label">Auto Captions</span>
+                <div class="caption-stage caption-stage--phone">
+                  <span class="cap-word">Hello</span>
+                  <span class="cap-word">world,</span>
+                  <span class="cap-word cap-gold">this</span>
+                  <span class="cap-word cap-gold">is</span>
+                  <span class="cap-word">Zyvix.</span>
+                </div>
+                <span class="app-demo-sub">Captions, word by word</span>
+              </div>
+              <div class="app-card">
+                <span class="app-card-label">Languages</span>
+                <span class="app-card-text">Hindi &middot; Hinglish &middot; English</span>
+              </div>
+            </div>
+          </div>
+          <figcaption>App preview &mdash; one screen, both tools. Preview, not a screenshot.</figcaption>
+        </figure>
+        <div class="showcase-copy">
+          <div class="showcase-feature">
+            <h3>Motion Type</h3>
+            <p>Your words, moving. Type a line, pick a style, and Zyvix animates every word &mdash; big entrances, smooth bounces, gold highlights.</p>
+            <ul class="showcase-list">
+              <li>Kinetic text styles, ready in seconds</li>
+              <li>Stickers, effects and 100+ sound effects built in</li>
+              <li>Export and post anywhere</li>
+            </ul>
+            <span class="tag tag-live">Available now</span>
+          </div>
+          <div class="showcase-feature">
+            <h3>Auto Captions</h3>
+            <p>Pick a video and Zyvix writes the subtitles for you &mdash; timed to the voice, styled to match, in Hindi, Hinglish or English.</p>
+            <ul class="showcase-list">
+              <li>Automatic transcription, no typing</li>
+              <li>Word-by-word timing, styled captions</li>
+              <li>Hindi, Hinglish and English</li>
+            </ul>
+            <span class="tag tag-live">Available now</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <p class="eyebrow reveal">How it works</p>
+      <h2 class="reveal">Three steps. <span class="serif-accent">No editing skills needed.</span></h2>
+      <p class="section-sub reveal">From blank screen to finished video in minutes.</p>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="step-num">1</span>
+          <h3>Write it</h3>
+          <p>Type your script, or open Motion Type and Auto Captions from Home.</p>
+        </li>
+        <li class="reveal">
+          <span class="step-num">2</span>
+          <h3>Animate it</h3>
+          <p>Pick a text style, preview it live, and add sound effects or stickers.</p>
+        </li>
+        <li class="reveal">
+          <span class="step-num">3</span>
+          <h3>Export &amp; share</h3>
+          <p>Save your video and post it on TikTok, Instagram, YouTube &mdash; anywhere.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT (side-image layout, demo standard) ============ -->
+  <section class="section section-alt" id="about">
+    <div class="wrap about-side">
+      <div class="about-copy">
+        <p class="eyebrow reveal">About</p>
+        <h2 class="reveal">Made for creators <span class="serif-accent">who post every day.</span></h2>
+        <div class="about-card reveal">
+          <p>Zyvix is a free Android video editor that turns plain text into moving video. Type your words, pick a style, and export a video &mdash; with automatic captions, 100+ sound effects and 114 stickers built in.</p>
+          <p>No ads, no subscription, no sign-up. Made for creators who post on TikTok, Instagram and YouTube.</p>
+          <p class="about-points"><span>Free forever</span><span>No ads</span><span>No login</span></p>
+        </div>
+      </div>
+      <figure class="about-visual reveal">
+        <img src="assets/hero-animated.jpg" alt="Zyvix artwork — glossy gold Z icon with orbit rings and gold ribbons on black" loading="lazy">
+        <figcaption>Black + gold Liquid Glass &mdash; the Zyvix look.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ COMING SOON ============ -->
+  <section class="section" id="coming">
+    <div class="wrap">
+      <p class="eyebrow reveal">Coming soon</p>
+      <h2 class="reveal">Coming <span class="serif-accent">soon</span></h2>
+      <p class="section-sub reveal">Two big things are on the way. They are not in the app yet &mdash; here is what is coming.</p>
+      <div class="coming-grid">
+        <article class="coming-card reveal">
+          <span class="tag tag-soon">Coming soon</span>
+          <h3>AI Agent</h3>
+          <p>An editor that edits itself. The AI agent watches your video, picks the right sound effects, and makes the cuts for you.</p>
+        </article>
+        <article class="coming-card reveal">
+          <span class="tag tag-live">Partly live in v54</span>
+          <h3>Auto-Updater</h3>
+          <p>Update notifications are live in v54 &mdash; when a new version is out, Zyvix tells you once a day and links you here to update. Automatic download and install come later.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OPEN SOURCE ============ -->
+  <section class="section section-alt" id="opensource">
+    <div class="wrap">
+      <p class="eyebrow reveal">Open source</p>
+      <h2 class="reveal">Zyvix is <span class="serif-accent">open source.</span></h2>
+      <p class="section-sub reveal">ZYVIX is a free, open-source video editor for Android. Motion Type, Auto Captions, 100+ sound effects and 114+ stickers. No ads, no login, no subscription. Anyone can contribute features &mdash; fix a bug, add a feature, or suggest an idea through pull requests and Issues on GitHub.</p>
+      <div class="reveal">
+        <!-- PLACEHOLDER: the public Zyvix GitHub repo is being created. Replace the href below with the real repo URL as soon as Ali sends it. -->
+        <a class="btn btn-big" href="#" onclick="return false;">Contribute on GitHub</a>
+        <p class="download-meta" style="margin-top:14px">GitHub repo link coming soon &mdash; the public Zyvix repo is being created. Check back here for the link.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DOWNLOAD ============ -->
+  <section class="section section-download" id="download">
+    <div class="wrap">
+      <p class="eyebrow reveal">Download</p>
+      <h2 class="reveal">Download <span class="serif-accent">Zyvix</span></h2>
+      <p class="section-sub reveal">Not on Google Play &mdash; download directly from here, the official site.</p>
+
+      <div class="download-box reveal">
+        <a class="btn btn-big" href="https://drive.google.com/uc?id=1SyQ6KK6OugN9B2S8usmQEEr9a4bnvjzk&amp;export=download" target="_blank" rel="noopener">Download Zyvix (.apk)</a>
+        <p class="download-meta">Version 3.9.15 (v54) &middot; 40.9 MB &middot; Android 7.0+ &middot; Updated 5 Dec 2026<br>
+        One single .apk file &mdash; tap it, install it. No extra app needed.<br>
+        Package: <code>com.typespark.app</code> &mdash; check it on the install screen.</p>
+        <p class="download-meta">Google Drive may show a warning page (&ldquo;can&rsquo;t scan this file for viruses&rdquo;) &mdash; tap <strong>Download anyway</strong>. The file is the official Zyvix APK.</p>
+      </div>
+
+      <div class="install">
+        <h3 class="reveal">How to install</h3>
+        <ol class="install-steps">
+          <li class="reveal"><strong>Uninstall any older build first.</strong> Same package (<code>com.typespark.app</code>), so a clean install &mdash; uninstall the old version first &mdash; is the safest option.</li>
+          <li class="reveal"><strong>Download</strong> the <code>zyvix-single.apk</code> file using the button above. It is one single file &mdash; no ZIP, no split parts, no extra installer app.</li>
+          <li class="reveal"><strong>Tap the downloaded file</strong> in your browser or Downloads, then tap <strong>Install</strong>.</li>
+          <li class="reveal">If asked, allow <strong>&ldquo;Install unknown apps&rdquo;</strong> for your browser or file manager (Settings &rarr; Apps &rarr; your browser &rarr; Install unknown apps &rarr; Allow).</li>
+          <li class="reveal">On Android 14+, a one-time <strong>32-bit warning</strong> may appear. Tap OK &mdash; it installs fine. The app is 32-bit-only, and this warning is expected.</li>
+        </ol>
+        <p class="reveal"><strong>After install:</strong> open the app &mdash; Home shows Motion Type and Auto Captions. Switch between Home, Upcoming and Settings from the bottom navigation bar.</p>
+        <p class="safety reveal"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></svg> Only download from this official site. Never download Zyvix from any other APK site.</p>
+      </div>
+
+      <div class="changelog reveal">
+        <h3>What&rsquo;s new</h3>
+        <ul>
+          <li><strong>v54 (3.9.15)</strong> &mdash; 5 Dec 2026 &mdash; <strong>Launch version.</strong> Animated home screen (logo, cards and footer slide in), bottom navigation (Home / Upcoming / Settings, gold icons), new Settings screen (API keys setup, Tutorials, WhatsApp contact, version &amp; about), and update notifications &mdash; the app checks for new versions on launch and tells you once a day when an update is ready.</li>
+          <li><strong>v53 (3.9.14)</strong> &mdash; 5 Dec 2026 &mdash; Text now sits on a dark frost: glass panels are blurred/dimmed behind the text so it reads clearly; background, animations and everything else unchanged.</li>
+          <li><strong>v52 (3.9.13)</strong> &mdash; 5 Dec 2026 &mdash; Home background animation removed (it looked laggy); static hero background with 3 drifting gold dots instead. Motion Type &rarr; Settings force-close fixed. Everything else from v51 unchanged.</li>
+          <li><strong>v51 (3.9.12)</strong> &mdash; 5 Dec 2026 &mdash; Animated home background, launch fade-in, Telegram links replaced with WhatsApp, YouTube removed, Liquid Glass + gold on all screens, Tutorials screen kept but empty for now, KineCut names replaced with Zyvix.</li>
+          <li><strong>v48 (3.9.9)</strong> &mdash; 5 Dec 2026 &mdash; Renamed to Zyvix, with a new black + gold Liquid Glass look and a new logo. Label-only rename of v47; no functional change.</li>
+          <li><strong>v47 (3.9.8)</strong> &mdash; 4 Dec 2026 &mdash; Previous release. Label-only rename of v3.2.2; no functional change.</li>
+          <li><strong>v3.2.2</strong> &mdash; 4 Dec 2026 &mdash; Launch crash fix.</li>
+          <li><strong>v3.2.1</strong> &mdash; 4 Dec 2026 &mdash; In-app updater removed (it caused a crash); everything else unchanged.</li>
+          <li><strong>v3.2</strong> &mdash; 4 Dec 2026 &mdash; Home, Upcoming &amp; Settings navigation, full Settings screen, logo fixes.</li>
+        </ul>
+        <p class="changelog-note">New versions appear here first. From v54, the app itself notifies you when an update is available.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <p class="eyebrow reveal">FAQ</p>
+      <h2 class="reveal">Frequently asked <span class="serif-accent">questions</span></h2>
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>Is Zyvix free?</summary>
+          <p>Yes. Zyvix is free, with no ads and no subscription. Everything in the app today is free to use.</p>
+        </details>
+        <details class="reveal">
+          <summary>Why isn&rsquo;t Zyvix on Google Play?</summary>
+          <p>Zyvix is distributed directly from this official website. You download the APK file here and install it yourself &mdash; the steps are in the Download section above.</p>
+        </details>
+        <details class="reveal">
+          <summary>How do I install the .apk file?</summary>
+          <p>Tap the Download button &mdash; one single .apk file downloads. Then tap the downloaded file and tap Install. If asked, allow &ldquo;Install unknown apps&rdquo; for your browser. No extra installer app is needed.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do I need SAI or any other installer app?</summary>
+          <p>No. v54 is a single .apk file, so Android&rsquo;s normal installer opens it by tapping. Older versions shipped as a split bundle that needed SAI &mdash; that is no longer the case.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will it work on my phone?</summary>
+          <p>Zyvix needs Android 7.0 or newer. On Android 14 and newer you may see a one-time 32-bit warning during install &mdash; tap OK. The app is 32-bit-only, and the warning is expected.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does the app add a watermark?</summary>
+          <p>Yes. Videos exported from Zyvix carry the Zyvix watermark.</p>
+        </details>
+        <details class="reveal">
+          <summary>How do I get updates?</summary>
+          <p>From v54, the app itself notifies you when an update is available &mdash; open the notification and it brings you back here to download. New versions also appear on this website first.</p>
+        </details>
+        <details class="reveal">
+          <summary>The app won&rsquo;t install / won&rsquo;t open. What do I do?</summary>
+          <p>First, uninstall any older build, then download the single .apk again and tap it to install. Make sure &ldquo;Install unknown apps&rdquo; is allowed for your browser. If the app still won&rsquo;t open, message us on WhatsApp (link in the footer below).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta">
+    <div class="wrap">
+      <h2 class="reveal">Ready to make your words <span class="serif-accent">move?</span></h2>
+      <p class="reveal">Free. No ads. Two minutes to install.</p>
+      <a class="btn btn-big reveal" href="https://drive.google.com/uc?id=1SyQ6KK6OugN9B2S8usmQEEr9a4bnvjzk&amp;export=download" target="_blank" rel="noopener">Download Zyvix (.apk)</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/zyvix-logo.png" alt="Zyvix logo" width="36" height="36">
+      <span>Zyvix</span>
+      <p>Make your words move.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#about">About</a>
+      <a href="#how">How it works</a>
+      <a href="#opensource">Open Source</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy">Privacy Policy</a>
+      <a href="terms">Terms of Use</a>
+      <a href="https://wa.me/923104834956" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+    <p class="footer-note">Package: com.typespark.app &middot; Android only &middot; Download only from this official site.<br>
+    &copy; 2026 Zyvix. All rights reserved. Android is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

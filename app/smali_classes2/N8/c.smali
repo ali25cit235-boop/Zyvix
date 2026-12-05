@@ -1,0 +1,39 @@
+.class public final LN8/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
+
+.field public final c:Z
+
+.field public d:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZZ)V
+    .locals 1
+
+    const-string v0, "k"
+
+    invoke-static {p1, v0}, Lf9/k;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "v"
+
+    invoke-static {p2, v0}, Lf9/k;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LN8/c;->a:Ljava/lang/String;
+
+    iput-object p2, p0, LN8/c;->b:Ljava/lang/String;
+
+    iput-boolean p3, p0, LN8/c;->c:Z
+
+    iput-boolean p4, p0, LN8/c;->d:Z
+
+    return-void
+.end method

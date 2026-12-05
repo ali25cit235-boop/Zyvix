@@ -1,0 +1,68 @@
+.class public final Ls7/f;
+.super Lj5/E4;
+.source "SourceFile"
+
+
+# virtual methods
+.method public final a(Lcom/kinecut/app/data/model/WordData;ILjava/util/List;)Z
+    .locals 0
+
+    const-string p2, "word"
+
+    invoke-static {p1, p2}, Lf9/k;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lcom/kinecut/app/data/model/WordData;->getFontFamily()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p2, "GreatVibes-Regular"
+
+    invoke-static {p1, p2}, Lf9/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    instance-of v0, p1, Ls7/f;
+
+    if-nez v0, :cond_1
+
+    const/4 p1, 0x0
+
+    return p1
+
+    :cond_1
+    check-cast p1, Ls7/f;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    :goto_0
+    const/4 p1, 0x1
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    const v0, -0x301bac1
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "Font(family=GreatVibes-Regular)"
+
+    return-object v0
+.end method
