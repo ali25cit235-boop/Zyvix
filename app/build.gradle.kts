@@ -51,6 +51,11 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
+    // Theme.Material3.* XML styles (themes.xml parent) come from the
+    // Material Components library, not from Compose Material3 — the
+    // standard template includes this line; without it AAPT fails with
+    // "style/Theme.Material3.DayNight.NoActionBar not found".
+    implementation("com.google.android.material:material:1.12.0")
     // Spec section 3 — the three lines beyond the template defaults:
     implementation("androidx.compose.animation:animation")
     implementation("androidx.compose.foundation:foundation")
