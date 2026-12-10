@@ -12,6 +12,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Repo uses SHA-256 object format (64-char hashes). The runner's
+      # `git init` defaults to SHA-1, so checkout's fetch by SHA fails with
+      # "couldn't find remote ref". Set the default BEFORE checkout runs.
+      - name: Use SHA-256 object format
+        run: git config --global init.defaultObjectFormat sha256
+
       - name: Checkout
         uses: actions/checkout@v4
 
