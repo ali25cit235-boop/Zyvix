@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <external-files-path name="bg_pictures" path="Pictures/" />
-    <external-files-path name="bg_movies" path="Movies/" />
-    <files-path name="bg_fallback" path="bgremover/" />
-</paths>

@@ -1,0 +1,32 @@
+# Zyvix — GitHub Actions build
+# Har push par debug APK banata hai aur artifact ke tor par deta hai.
+# Release (signed) build baad mein add hogi.
+name: Build Zyvix APK
+
+on:
+  push:
+    branches: [ phase3-offline-models ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: zyvix-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

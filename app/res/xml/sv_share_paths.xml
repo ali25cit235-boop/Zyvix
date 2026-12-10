@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <external-path name="sv_music" path="Music/Zyvix/" />
-    <external-files-path name="sv_private" path="Music/Zyvix/" />
-    <files-path name="sv_fallback" path="sv_music/" />
-</paths>

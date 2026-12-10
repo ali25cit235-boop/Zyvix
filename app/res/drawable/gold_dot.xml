@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- ZYVIX v52: small gold dot for the drifting home-screen particles (like zyvix.pages.dev) -->
-<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
-    <solid android:color="#FFE3A72F" />
-    <size android:width="12dp" android:height="12dp" />
-</shape>

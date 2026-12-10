@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <external-files-path name="audio_exports" path="Music/" />
-    <files-path name="audio_exports_fallback" path="audio/" />
-    <external-path name="ringtones" path="Ringtones/" />
-    <external-path name="notifications" path="Notifications/" />
-    <external-path name="alarms" path="Alarms/" />
-</paths>
