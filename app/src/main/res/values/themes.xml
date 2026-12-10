@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (standard Empty Activity template, Material3). -->
+    <!-- MainActivity calls enableEdgeToEdge(), so the status/navigation bars
+         are transparent and the page background shows behind them. -->
+    <style name="Theme.Zyvix" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
